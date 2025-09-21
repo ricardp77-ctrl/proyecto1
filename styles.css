@@ -1,0 +1,29 @@
+body {
+       font-family: 'Comic Sans MS', cursive, sans-serif;
+       background-color: #f0f8ff;
+   }
+   h1, h2 {
+       color: #ff69b4; /* Rosa infantil */
+   }
+   .navbar {
+       background-color: #87ceeb !important; /* Azul cielo */
+   }
+   .navbar-brand i {
+       color: #32cd32; /* Verde lima */
+   }
+   .btn-primary {
+       background-color: #32cd32;
+       border-color: #32cd32;
+   }
+   #home {
+       background: linear-gradient(to bottom, #87ceeb, #f0f8ff);
+       padding: 50px;
+       border-radius: 10px;
+   }
+   .carousel img {
+       max-height: 400px;
+       object-fit: cover;
+   }
+   section {
+       margin-bottom: 50px;
+   }

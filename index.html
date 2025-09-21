@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+   <html lang="es">
+   <head>
+       <meta charset="UTF-8">
+       <meta name="viewport" content="width=device-width, initial-scale=1.0">
+       <title>Centro Infantil Bilingüe “NEURO STAR KIDS”</title>
+       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+       <link rel="stylesheet" href="styles.css">
+   </head>
+   <body>
+       <header>
+           <nav class="navbar navbar-expand-lg navbar-light bg-light">
+               <div class="container">
+                   <a class="navbar-brand" href="#">NEURO STAR KIDS <i class="fas fa-child"></i></a>
+                   <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                       <span class="navbar-toggler-icon"></span>
+                   </button>
+                   <div class="collapse navbar-collapse" id="navbarNav">
+                       <ul class="navbar-nav ms-auto">
+                           <li class="nav-item"><a class="nav-link" href="#home">Inicio</a></li>
+                           <li class="nav-item"><a class="nav-link" href="#services">Servicios</a></li>
+                           <li class="nav-item"><a class="nav-link" href="#inventory">Inventario</a></li>
+                           <li class="nav-item"><a class="nav-link" href="#videos">Videos</a></li>
+                           <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonios</a></li>
+                           <li class="nav-item"><a class="nav-link" href="#contact">Contacto</a></li>
+                           <li class="nav-item"><a class="nav-link" href="#login">Login</a></li>
+                           <li class="nav-item"><a class="nav-link" href="#inscriptions">Inscripciones</a></li>
+                           <li class="nav-item"><button id="lang-switch" class="btn btn-link">English</button></li>
+                       </ul>
+                   </div>
+               </div>
+           </nav>
+       </header>
+
+       <section id="home" class="container my-5 animate__animated animate__fadeIn">
+           <h1>Bienvenidos a NEURO STAR KIDS</h1>
+           <p>Centro infantil bilingüe para niños de 3 meses a 5 años.</p>
+           <div id="carouselExample" class="carousel slide">
+               <div class="carousel-inner">
+                   <div class="carousel-item active"><img src="https://via.placeholder.com/800x400?text=Actividad+1" class="d-block w-100" alt="Actividad 1"></div>
+                   <div class="carousel-item"><img src="https://via.placeholder.com/800x400?text=Actividad+2" class="d-block w-100" alt="Actividad 2"></div>
+               </div>
+               <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+               <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+           </div>
+       </section>
+
+       <section id="services" class="container my-5 animate__animated animate__fadeIn">
+           <h2>Servicios</h2>
+           <ul class="list-group">
+               <li class="list-group-item">Maternal(3-12 meses)</li>
+               <li class="list-group-item">Inicial I (1-3 años)</li>
+               <li class="list-group-item">Inicial II (3-5 años)</li>
+               <li class="list-group-item">Tareas Dirigidas</li>
+               <li class="list-group-item">Nivelación Escolar</li>
+               <li class="list-group-item">Terapia de Lenguaje</li>
+               <li class="list-group-item">Vacacionales</li>
+           </ul>
+       </section>
+
+       <section id="inventory" class="container my-5 animate__animated animate__fadeIn">
+           <h2>Inventario</h2>
+           <table class="table table-striped">
+               <thead>
+                   <tr>
+                       <th>Item</th>
+                       <th>Categoría</th>
+                       <th>Cantidad</th>
+                   </tr>
+               </thead>
+               <tbody>
+                   <tr><td>Libros de cuentos</td><td>Didácticos</td><td>50</td></tr>
+                   <tr><td>Uniformes talla 2</td><td>Uniformes</td><td>20</td></tr>
+                   <tr><td>Uniformes talla 3</td><td>Uniformes</td><td>20</td></tr>
+                   <tr><td>Uniformes talla 4</td><td>Uniformes</td><td>20</td></tr>
+                   <tr><td>Libros escolares</td><td>Escolares</td><td>30</td></tr>
+               </tbody>
+           </table>
+       </section>
+
+       <section id="videos" class="container my-5 animate__animated animate__fadeIn">
+           <h2>Videos de Actividades</h2>
+           <div class="row">
+               <div class="col-md-6">
+                   <iframe width="100%" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+               </div>
+           </div>
+       </section>
+
+       <section id="testimonials" class="container my-5 animate__animated animate__fadeIn">
+           <h2>Experiencias de Padres</h2>
+           <div class="card">
+               <div class="card-body">
+                   <p>"Mi hijo ha aprendido mucho en NEURO STAR KIDS. ¡Recomendado!" - Padre A</p>
+               </div>
+           </div>
+       </section>
+
+       <section id="contact" class="container my-5 animate__animated animate__fadeIn">
+           <h2>Contacto</h2>
+           <form id="contactForm">
+               <div class="mb-3"><input type="text" class="form-control" id="contactName" placeholder="Nombre"></div>
+               <div class="mb-3"><input type="email" class="form-control" id="contactEmail" placeholder="Email"></div>
+               <div class="mb-3"><textarea class="form-control" id="contactMessage" placeholder="Mensaje"></textarea></div>
+               <button type="submit" class="btn btn-primary">Enviar</button>
+           </form>
+           <p id="contactMessage"></p>
+       </section>
+
+       <section id="login" class="container my-5 animate__animated animate__fadeIn">
+           <h2>Login</h2>
+           <form id="loginForm">
+               <div class="mb-3"><input type="text" class="form-control" id="username" placeholder="Usuario"></div>
+               <div class="mb-3"><input type="password" class="form-control" id="password" placeholder="Contraseña"></div>
+               <button type="submit" class="btn btn-primary">Iniciar Sesión</button>
+               <button type="button" id="registerBtn" class="btn btn-secondary mt-2">Registrarse</button>
+           </form>
+           <p id="loginMessage"></p>
+       </section>
+
+       <section id="inscriptions" class="container my-5 animate__animated animate__fadeIn">
+           <h2>Inscripciones y Matrículas</h2>
+           <form id="inscriptionForm">
+               <div class="mb-3"><input type="text" class="form-control" id="childName" placeholder="Nombre del niño"></div>
+               <div class="mb-3"><input type="number" class="form-control" id="age" placeholder="Edad (meses o años)"></div>
+               <div class="mb-3">
+                   <select class="form-control" id="service">
+                       <option>Maternal</option>
+                       <option>Inicial I</option>
+                       <option>Inicial II</option>
+                       <option>Tareas Dirigidas</option>
+                       <option>Nivelación Escolar</option>
+                       <option>Terapia de Lenguaje</option>
+                   </select>
+               </div>
+               <button type="submit" class="btn btn-primary">Inscribir</button>
+           </form>
+           <p id="inscriptionMessage"></p>
+       </section>
+
+       <footer class="bg-light text-center py-3">
+           <p>&copy; 2025 NEURO STAR KIDS</p>
+       </footer>
+
+       <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+       <script src="script.js"></script>
+   </body>
+   </html>
