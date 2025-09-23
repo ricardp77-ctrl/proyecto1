@@ -1,29 +1,80 @@
 body {
-       font-family: 'Comic Sans MS', cursive, sans-serif;
-       background-color: #f0f8ff;
-   }
-   h1, h2 {
-       color: #ff69b4; /* Rosa infantil */
-   }
-   .navbar {
-       background-color: #87ceeb !important; /* Azul cielo */
-   }
-   .navbar-brand i {
-       color: #32cd32; /* Verde lima */
-   }
-   .btn-primary {
-       background-color: #32cd32;
-       border-color: #32cd32;
-   }
-   #home {
-       background: linear-gradient(to bottom, #87ceeb, #f0f8ff);
-       padding: 50px;
-       border-radius: 10px;
-   }
-   .carousel img {
-       max-height: 400px;
-       object-fit: cover;
-   }
-   section {
-       margin-bottom: 50px;
-   }
+         font-family: 'Comic Sans MS', cursive, sans-serif;
+         background-color: #9beca6;
+     }
+     h1, h2 {
+         color: #ecadcc; /* Rosa infantil */
+     }
+     .navbar {
+         background-color: #87ceeb !important; /* Azul cielo */
+     }
+     .navbar-brand i {
+         color: #32cd32; /* Verde lima */
+     }
+     .btn-primary {
+         background-color: #32cd32;
+         border-color: #32cd32;
+     }
+     #home {
+         background: linear-gradient(to bottom, #87ceeb, #f0f8ff);
+         padding: 50px;
+         border-radius: 10px;
+     }
+     .carousel {
+         max-width: 600px; /* Limita el ancho del carrusel */
+         margin: 0 auto; /* Centra el carrusel */
+     }
+     .carousel img {
+         max-height: 200px; /* Tamaño más pequeño */
+         max-width: 100%; /* Asegura que no exceda el contenedor */
+         object-fit: contain; /* Muestra la imagen completa sin recorte */
+         border-radius: 10px; /* Bordes redondeados */
+     }
+     section {
+         margin-bottom: 50px;
+     }
+     .social-links {
+         margin-bottom: 10px;
+     }
+     .social-icon {
+         font-size: 24px; /* Tamaño de los íconos */
+         color: #ff69b4; /* Rosa infantil */
+         margin: 0 10px; /* Espacio entre íconos */
+         text-decoration: none;
+     }
+     .social-icon:hover {
+         color: #32cd32; /* Verde lima al pasar el ratón */
+     }
+     footer a[href^="tel"] {
+         color: #32cd32; /* Verde lima para el número */
+         text-decoration: none;
+     }
+     footer a[href^="tel"]:hover {
+         text-decoration: underline;
+     }
+     .testimonio-videos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.video {
+    flex: 1 1 300px;
+    max-width: 560px;
+}
+
+.video video {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+}
+
+.testimonio-descripcion {
+    font-size: 1rem;
+    font-style: italic;
+    color: #333;
+    text-align: center;
+    margin-top: 10px;
+    padding: 0 10px;
+}
