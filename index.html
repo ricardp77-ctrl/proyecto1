@@ -1,6 +1,7 @@
 <!DOCTYPE html>
    <html lang="es">
    <head>
+    
        <meta charset="UTF-8">
        <meta name="viewport" content="width=device-width, initial-scale=1.0">
        <title>Centro Infantil Bilingüe “NEURO STAR KIDS”</title>
@@ -8,6 +9,14 @@
        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
        <link rel="stylesheet" href="styles.css">
+       <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+       <link rel="stylesheet" href="lib/bootstrap.min.css">
+       <link rel="stylesheet" href="lib/animate.min.css">
+       <link rel="stylesheet" href="lib/all.min.css">
+    <script src="lib/bootstrap.bundle.min.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonios</title>
+    <link rel="stylesheet" href="styles.css">
    </head>
    <body>
        <header>
@@ -33,20 +42,22 @@
                </div>
            </nav>
        </header>
-
-       <section id="home" class="container my-5 animate__animated animate__fadeIn">
+        <section id="home" class="container my-5 animate__animated animate__fadeIn">
            <h1>Bienvenidos a NEURO STAR KIDS</h1>
            <p>Centro infantil bilingüe para niños de 3 meses a 5 años.</p>
            <div id="carouselExample" class="carousel slide">
                <div class="carousel-inner">
-                   <div class="carousel-item active"><img src="https://via.placeholder.com/800x400?text=Actividad+1" class="d-block w-100" alt="Actividad 1"></div>
-                   <div class="carousel-item"><img src="https://via.placeholder.com/800x400?text=Actividad+2" class="d-block w-100" alt="Actividad 2"></div>
+               <div class="carousel-item"><img src="https://via.placeholder.com/800x400?text=Actividad+2" class="d-block w-100" alt="Actividad 2"></div>
+               </div>
+               <div class="carousel-inner">
+               <div class="carousel-item active"><img src="images/logonsk.jpeg" class="d-block w-100" alt="Actividad 1"></div>
+               <div class="carousel-item"><img src="images/actividades.jpeg" class="d-block w-100" alt="Actividad 2"></div>
                </div>
                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
                <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
            </div>
        </section>
-
+     
        <section id="services" class="container my-5 animate__animated animate__fadeIn">
            <h2>Servicios</h2>
            <ul class="list-group">
@@ -80,23 +91,22 @@
            </table>
        </section>
 
-       <section id="videos" class="container my-5 animate__animated animate__fadeIn">
-           <h2>Videos de Actividades</h2>
-           <div class="row">
-               <div class="col-md-6">
-                   <iframe width="100%" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
-               </div>
-           </div>
-       </section>
-
-       <section id="testimonials" class="container my-5 animate__animated animate__fadeIn">
-           <h2>Experiencias de Padres</h2>
-           <div class="card">
-               <div class="card-body">
-                   <p>"Mi hijo ha aprendido mucho en NEURO STAR KIDS. ¡Recomendado!" - Padre A</p>
-               </div>
-           </div>
-       </section>
+     <section id="testimonios">
+        <h2>Testimonios</h2>
+        <div class="testimonio-videos">
+            <div class="video">
+                <video 
+                    width="560" 
+                    height="315" 
+                    controls
+                    title="Testimonio 1">
+                    <source src="videos/Testimonio 1.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+                <p class="testimonio-descripcion">María, madre: "Este programa ha transformado la forma en que mi hijo aprende. ¡Recomiendo esta experiencia a todos los padres!"</p>
+            </div>
+        </div>
+    </section>
 
        <section id="contact" class="container my-5 animate__animated animate__fadeIn">
            <h2>Contacto</h2>
@@ -140,6 +150,19 @@
            <p id="inscriptionMessage"></p>
        </section>
 
+       <footer class="bg-light text-center py-3">
+                       <option>Nivelación Escolar</option>
+                       <option>Terapia de Lenguaje</option>
+                   </select>
+               </div>
+               <button type="submit" class="btn btn-primary">Inscribir</button>
+           </form>
+           <p id="inscriptionMessage"></p>
+       </section>
+
+       <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+       <script src="script.js"></script>
+   
        <footer class="bg-light text-center py-3">
            <p>&copy; 2025 NEURO STAR KIDS</p>
        </footer>
